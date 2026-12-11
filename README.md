@@ -73,3 +73,4 @@ Test inti: penjualan mengurangi stok dan mencatat pemasukan, penjualan ditolak b
 ## Belum termasuk
 Multi-cabang, pembayaran online/POS, aplikasi mobile, notifikasi WhatsApp/email, ekspor Excel/PDF, pembatalan (void) penjualan.
 "# buku_waroeng" 
+"# buku_waroeng" 
